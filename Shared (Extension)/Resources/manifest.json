@@ -1,0 +1,30 @@
+{
+   "action": {
+      "default_popup": "popup.html",
+      "default_title": "BJCORD"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "content-scripts/content.js" ],
+      "matches": [ "https://www.acmicpc.net/*" ]
+   } ],
+   "description": "방금 푼 문제를 디스코드로!",
+   "host_permissions": [ "https://www.acmicpc.net/*", "https://solved.ac/api/v3/*" ],
+   "icons": {
+      "128": "/icons/128.png",
+      "16": "/icons/16.png",
+      "32": "/icons/32.png",
+      "48": "/icons/48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqDL56TN/AKk87vTeHez9ZFYAohISXwgQZRGKdsznrwg3afRXXYV4JwHqNRpvfZnPFSixpOoClLv873K2Edd2ubc0iz8yERdsImsPMOBE7UkPk9dN4Pn8TL3Fy3g//99z7WkJrAT+Ez006AcH9OqWTVVDMXWsrhXVVd/JO5GQyGKlFW73NAUUahS093XdHjXHN+emoQ812pAxSpjn0YxkPqoHIv5G+J+luGv1UB579m+Iv+fSt2/ZSqd5TzOkZgowJfziQ+osEAuu2JIMYNkua6wwKXTXWkKQC0pQsXbiTS9++NPmIqRwgOAJ/l0JQ050v9UT6oh4Nmrdmdm+3QWf0QIDAQAB",
+   "manifest_version": 3,
+   "name": "백준코드",
+   "options_ui": {
+      "page": "options.html"
+   },
+   "permissions": [ "storage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.0.3"
+}

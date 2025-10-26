@@ -1,0 +1,1031 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AF6FC1ED2EAD02BC0052262F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6FC1EC2EAD02BC0052262F /* AppDelegate.swift */; };
+		AF6FC1EF2EAD02BC0052262F /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6FC1EE2EAD02BC0052262F /* SceneDelegate.swift */; };
+		AF6FC1F22EAD02BC0052262F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1F02EAD02BC0052262F /* LaunchScreen.storyboard */; };
+		AF6FC1F52EAD02BC0052262F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1F32EAD02BC0052262F /* Main.storyboard */; };
+		AF6FC1FE2EAD02BC0052262F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6FC1FD2EAD02BC0052262F /* AppDelegate.swift */; };
+		AF6FC2012EAD02BC0052262F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1FF2EAD02BC0052262F /* Main.storyboard */; };
+		AF6FC2082EAD02BC0052262F /* BJCORD Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AF6FC2072EAD02BC0052262F /* BJCORD Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AF6FC2122EAD02BC0052262F /* BJCORD Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AF6FC2112EAD02BC0052262F /* BJCORD Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AF6FC2172EAD02BC0052262F /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1DC2EAD02BB0052262F /* Main.html */; };
+		AF6FC2182EAD02BC0052262F /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1DC2EAD02BB0052262F /* Main.html */; };
+		AF6FC2192EAD02BC0052262F /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1DE2EAD02BB0052262F /* Icon.png */; };
+		AF6FC21A2EAD02BC0052262F /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1DE2EAD02BB0052262F /* Icon.png */; };
+		AF6FC21B2EAD02BC0052262F /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1DF2EAD02BB0052262F /* Style.css */; };
+		AF6FC21C2EAD02BC0052262F /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1DF2EAD02BB0052262F /* Style.css */; };
+		AF6FC21D2EAD02BC0052262F /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1E02EAD02BB0052262F /* Script.js */; };
+		AF6FC21E2EAD02BC0052262F /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1E02EAD02BB0052262F /* Script.js */; };
+		AF6FC21F2EAD02BC0052262F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6FC1E12EAD02BB0052262F /* ViewController.swift */; };
+		AF6FC2202EAD02BC0052262F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6FC1E12EAD02BB0052262F /* ViewController.swift */; };
+		AF6FC2212EAD02BC0052262F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1E22EAD02BC0052262F /* Assets.xcassets */; };
+		AF6FC2222EAD02BC0052262F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC1E22EAD02BC0052262F /* Assets.xcassets */; };
+		AF6FC2232EAD02BC0052262F /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6FC1E42EAD02BC0052262F /* SafariWebExtensionHandler.swift */; };
+		AF6FC2242EAD02BC0052262F /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6FC1E42EAD02BC0052262F /* SafariWebExtensionHandler.swift */; };
+		AF6FC2412EAD02BC0052262F /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2362EAD02BC0052262F /* background.js */; };
+		AF6FC2422EAD02BC0052262F /* wxt.svg in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2372EAD02BC0052262F /* wxt.svg */; };
+		AF6FC2432EAD02BC0052262F /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2382EAD02BC0052262F /* popup.html */; };
+		AF6FC2442EAD02BC0052262F /* _metadata in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2392EAD02BC0052262F /* _metadata */; };
+		AF6FC2452EAD02BC0052262F /* chunks in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23A2EAD02BC0052262F /* chunks */; };
+		AF6FC2462EAD02BC0052262F /* content-scripts in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23B2EAD02BC0052262F /* content-scripts */; };
+		AF6FC2472EAD02BC0052262F /* icons in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23C2EAD02BC0052262F /* icons */; };
+		AF6FC2482EAD02BC0052262F /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23D2EAD02BC0052262F /* manifest.json */; };
+		AF6FC2492EAD02BC0052262F /* thumbnail.png in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23E2EAD02BC0052262F /* thumbnail.png */; };
+		AF6FC24A2EAD02BC0052262F /* options.html in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23F2EAD02BC0052262F /* options.html */; };
+		AF6FC24B2EAD02BC0052262F /* assets in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2402EAD02BC0052262F /* assets */; };
+		AF6FC24C2EAD02BC0052262F /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2362EAD02BC0052262F /* background.js */; };
+		AF6FC24D2EAD02BC0052262F /* wxt.svg in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2372EAD02BC0052262F /* wxt.svg */; };
+		AF6FC24E2EAD02BC0052262F /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2382EAD02BC0052262F /* popup.html */; };
+		AF6FC24F2EAD02BC0052262F /* _metadata in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2392EAD02BC0052262F /* _metadata */; };
+		AF6FC2502EAD02BC0052262F /* chunks in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23A2EAD02BC0052262F /* chunks */; };
+		AF6FC2512EAD02BC0052262F /* content-scripts in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23B2EAD02BC0052262F /* content-scripts */; };
+		AF6FC2522EAD02BC0052262F /* icons in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23C2EAD02BC0052262F /* icons */; };
+		AF6FC2532EAD02BC0052262F /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23D2EAD02BC0052262F /* manifest.json */; };
+		AF6FC2542EAD02BC0052262F /* thumbnail.png in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23E2EAD02BC0052262F /* thumbnail.png */; };
+		AF6FC2552EAD02BC0052262F /* options.html in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC23F2EAD02BC0052262F /* options.html */; };
+		AF6FC2562EAD02BC0052262F /* assets in Resources */ = {isa = PBXBuildFile; fileRef = AF6FC2402EAD02BC0052262F /* assets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AF6FC2092EAD02BC0052262F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF6FC1D62EAD02BB0052262F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF6FC2062EAD02BC0052262F;
+			remoteInfo = "BaekjoonCord Extension (iOS)";
+		};
+		AF6FC2132EAD02BC0052262F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF6FC1D62EAD02BB0052262F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF6FC2102EAD02BC0052262F;
+			remoteInfo = "BaekjoonCord Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AF6FC22A2EAD02BC0052262F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AF6FC2082EAD02BC0052262F /* BJCORD Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC2312EAD02BC0052262F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AF6FC2122EAD02BC0052262F /* BJCORD Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AF6FC1DD2EAD02BB0052262F /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		AF6FC1DE2EAD02BB0052262F /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		AF6FC1DF2EAD02BB0052262F /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		AF6FC1E02EAD02BB0052262F /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		AF6FC1E12EAD02BB0052262F /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		AF6FC1E22EAD02BC0052262F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AF6FC1E42EAD02BC0052262F /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		AF6FC1E92EAD02BC0052262F /* Baekjoon Cord.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Baekjoon Cord.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF6FC1EC2EAD02BC0052262F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AF6FC1EE2EAD02BC0052262F /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		AF6FC1F12EAD02BC0052262F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AF6FC1F42EAD02BC0052262F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		AF6FC1F62EAD02BC0052262F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AF6FC1FB2EAD02BC0052262F /* Baekjoon Cord.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Baekjoon Cord.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF6FC1FD2EAD02BC0052262F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AF6FC2002EAD02BC0052262F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		AF6FC2022EAD02BC0052262F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AF6FC2072EAD02BC0052262F /* BJCORD Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "BJCORD Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF6FC20C2EAD02BC0052262F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AF6FC2112EAD02BC0052262F /* BJCORD Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "BJCORD Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF6FC2162EAD02BC0052262F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AF6FC2362EAD02BC0052262F /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = Resources/background.js; sourceTree = "<group>"; };
+		AF6FC2372EAD02BC0052262F /* wxt.svg */ = {isa = PBXFileReference; lastKnownFileType = text; name = wxt.svg; path = Resources/wxt.svg; sourceTree = "<group>"; };
+		AF6FC2382EAD02BC0052262F /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = Resources/popup.html; sourceTree = "<group>"; };
+		AF6FC2392EAD02BC0052262F /* _metadata */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _metadata; path = Resources/_metadata; sourceTree = "<group>"; };
+		AF6FC23A2EAD02BC0052262F /* chunks */ = {isa = PBXFileReference; lastKnownFileType = folder; name = chunks; path = Resources/chunks; sourceTree = "<group>"; };
+		AF6FC23B2EAD02BC0052262F /* content-scripts */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "content-scripts"; path = "Resources/content-scripts"; sourceTree = "<group>"; };
+		AF6FC23C2EAD02BC0052262F /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = Resources/icons; sourceTree = "<group>"; };
+		AF6FC23D2EAD02BC0052262F /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+		AF6FC23E2EAD02BC0052262F /* thumbnail.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = thumbnail.png; path = Resources/thumbnail.png; sourceTree = "<group>"; };
+		AF6FC23F2EAD02BC0052262F /* options.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = options.html; path = Resources/options.html; sourceTree = "<group>"; };
+		AF6FC2402EAD02BC0052262F /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; name = assets; path = Resources/assets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AF6FC1E62EAD02BC0052262F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC1F82EAD02BC0052262F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC2042EAD02BC0052262F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC20E2EAD02BC0052262F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AF6FC1D52EAD02BB0052262F = {
+			isa = PBXGroup;
+			children = (
+				AF6FC1DA2EAD02BB0052262F /* Shared (App) */,
+				AF6FC1E32EAD02BC0052262F /* Shared (Extension) */,
+				AF6FC1EB2EAD02BC0052262F /* iOS (App) */,
+				AF6FC1FC2EAD02BC0052262F /* macOS (App) */,
+				AF6FC20B2EAD02BC0052262F /* iOS (Extension) */,
+				AF6FC2152EAD02BC0052262F /* macOS (Extension) */,
+				AF6FC1EA2EAD02BC0052262F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AF6FC1DA2EAD02BB0052262F /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				AF6FC1E12EAD02BB0052262F /* ViewController.swift */,
+				AF6FC1E22EAD02BC0052262F /* Assets.xcassets */,
+				AF6FC1DB2EAD02BB0052262F /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		AF6FC1DB2EAD02BB0052262F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AF6FC1DC2EAD02BB0052262F /* Main.html */,
+				AF6FC1DE2EAD02BB0052262F /* Icon.png */,
+				AF6FC1DF2EAD02BB0052262F /* Style.css */,
+				AF6FC1E02EAD02BB0052262F /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AF6FC1E32EAD02BC0052262F /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				AF6FC2352EAD02BC0052262F /* Resources */,
+				AF6FC1E42EAD02BC0052262F /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		AF6FC1EA2EAD02BC0052262F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AF6FC1E92EAD02BC0052262F /* Baekjoon Cord.app */,
+				AF6FC1FB2EAD02BC0052262F /* Baekjoon Cord.app */,
+				AF6FC2072EAD02BC0052262F /* BJCORD Extension.appex */,
+				AF6FC2112EAD02BC0052262F /* BJCORD Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AF6FC1EB2EAD02BC0052262F /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				AF6FC1EC2EAD02BC0052262F /* AppDelegate.swift */,
+				AF6FC1EE2EAD02BC0052262F /* SceneDelegate.swift */,
+				AF6FC1F02EAD02BC0052262F /* LaunchScreen.storyboard */,
+				AF6FC1F32EAD02BC0052262F /* Main.storyboard */,
+				AF6FC1F62EAD02BC0052262F /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		AF6FC1FC2EAD02BC0052262F /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				AF6FC1FD2EAD02BC0052262F /* AppDelegate.swift */,
+				AF6FC1FF2EAD02BC0052262F /* Main.storyboard */,
+				AF6FC2022EAD02BC0052262F /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		AF6FC20B2EAD02BC0052262F /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				AF6FC20C2EAD02BC0052262F /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		AF6FC2152EAD02BC0052262F /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				AF6FC2162EAD02BC0052262F /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		AF6FC2352EAD02BC0052262F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AF6FC2362EAD02BC0052262F /* background.js */,
+				AF6FC2372EAD02BC0052262F /* wxt.svg */,
+				AF6FC2382EAD02BC0052262F /* popup.html */,
+				AF6FC2392EAD02BC0052262F /* _metadata */,
+				AF6FC23A2EAD02BC0052262F /* chunks */,
+				AF6FC23B2EAD02BC0052262F /* content-scripts */,
+				AF6FC23C2EAD02BC0052262F /* icons */,
+				AF6FC23D2EAD02BC0052262F /* manifest.json */,
+				AF6FC23E2EAD02BC0052262F /* thumbnail.png */,
+				AF6FC23F2EAD02BC0052262F /* options.html */,
+				AF6FC2402EAD02BC0052262F /* assets */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AF6FC1E82EAD02BC0052262F /* BaekjoonCord (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF6FC22B2EAD02BC0052262F /* Build configuration list for PBXNativeTarget "BaekjoonCord (iOS)" */;
+			buildPhases = (
+				AF6FC1E52EAD02BC0052262F /* Sources */,
+				AF6FC1E62EAD02BC0052262F /* Frameworks */,
+				AF6FC1E72EAD02BC0052262F /* Resources */,
+				AF6FC22A2EAD02BC0052262F /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF6FC20A2EAD02BC0052262F /* PBXTargetDependency */,
+			);
+			name = "BaekjoonCord (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "BaekjoonCord (iOS)";
+			productReference = AF6FC1E92EAD02BC0052262F /* Baekjoon Cord.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AF6FC1FA2EAD02BC0052262F /* BaekjoonCord (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF6FC2322EAD02BC0052262F /* Build configuration list for PBXNativeTarget "BaekjoonCord (macOS)" */;
+			buildPhases = (
+				AF6FC1F72EAD02BC0052262F /* Sources */,
+				AF6FC1F82EAD02BC0052262F /* Frameworks */,
+				AF6FC1F92EAD02BC0052262F /* Resources */,
+				AF6FC2312EAD02BC0052262F /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF6FC2142EAD02BC0052262F /* PBXTargetDependency */,
+			);
+			name = "BaekjoonCord (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "BaekjoonCord (macOS)";
+			productReference = AF6FC1FB2EAD02BC0052262F /* Baekjoon Cord.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AF6FC2062EAD02BC0052262F /* BaekjoonCord Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF6FC2272EAD02BC0052262F /* Build configuration list for PBXNativeTarget "BaekjoonCord Extension (iOS)" */;
+			buildPhases = (
+				AF6FC2032EAD02BC0052262F /* Sources */,
+				AF6FC2042EAD02BC0052262F /* Frameworks */,
+				AF6FC2052EAD02BC0052262F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "BaekjoonCord Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "BaekjoonCord Extension (iOS)";
+			productReference = AF6FC2072EAD02BC0052262F /* BJCORD Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AF6FC2102EAD02BC0052262F /* BaekjoonCord Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF6FC22E2EAD02BC0052262F /* Build configuration list for PBXNativeTarget "BaekjoonCord Extension (macOS)" */;
+			buildPhases = (
+				AF6FC20D2EAD02BC0052262F /* Sources */,
+				AF6FC20E2EAD02BC0052262F /* Frameworks */,
+				AF6FC20F2EAD02BC0052262F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "BaekjoonCord Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "BaekjoonCord Extension (macOS)";
+			productReference = AF6FC2112EAD02BC0052262F /* BJCORD Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF6FC1D62EAD02BB0052262F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					AF6FC1E82EAD02BC0052262F = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					AF6FC1FA2EAD02BC0052262F = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					AF6FC2062EAD02BC0052262F = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					AF6FC2102EAD02BC0052262F = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = AF6FC1D92EAD02BB0052262F /* Build configuration list for PBXProject "BaekjoonCord" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AF6FC1D52EAD02BB0052262F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AF6FC1EA2EAD02BC0052262F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF6FC1E82EAD02BC0052262F /* BaekjoonCord (iOS) */,
+				AF6FC1FA2EAD02BC0052262F /* BaekjoonCord (macOS) */,
+				AF6FC2062EAD02BC0052262F /* BaekjoonCord Extension (iOS) */,
+				AF6FC2102EAD02BC0052262F /* BaekjoonCord Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AF6FC1E72EAD02BC0052262F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6FC2192EAD02BC0052262F /* Icon.png in Resources */,
+				AF6FC1F22EAD02BC0052262F /* LaunchScreen.storyboard in Resources */,
+				AF6FC2172EAD02BC0052262F /* Main.html in Resources */,
+				AF6FC21D2EAD02BC0052262F /* Script.js in Resources */,
+				AF6FC2212EAD02BC0052262F /* Assets.xcassets in Resources */,
+				AF6FC1F52EAD02BC0052262F /* Main.storyboard in Resources */,
+				AF6FC21B2EAD02BC0052262F /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC1F92EAD02BC0052262F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6FC21A2EAD02BC0052262F /* Icon.png in Resources */,
+				AF6FC21C2EAD02BC0052262F /* Style.css in Resources */,
+				AF6FC2012EAD02BC0052262F /* Main.storyboard in Resources */,
+				AF6FC21E2EAD02BC0052262F /* Script.js in Resources */,
+				AF6FC2222EAD02BC0052262F /* Assets.xcassets in Resources */,
+				AF6FC2182EAD02BC0052262F /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC2052EAD02BC0052262F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6FC2502EAD02BC0052262F /* chunks in Resources */,
+				AF6FC2512EAD02BC0052262F /* content-scripts in Resources */,
+				AF6FC2542EAD02BC0052262F /* thumbnail.png in Resources */,
+				AF6FC24D2EAD02BC0052262F /* wxt.svg in Resources */,
+				AF6FC24F2EAD02BC0052262F /* _metadata in Resources */,
+				AF6FC2532EAD02BC0052262F /* manifest.json in Resources */,
+				AF6FC24E2EAD02BC0052262F /* popup.html in Resources */,
+				AF6FC2552EAD02BC0052262F /* options.html in Resources */,
+				AF6FC2522EAD02BC0052262F /* icons in Resources */,
+				AF6FC24C2EAD02BC0052262F /* background.js in Resources */,
+				AF6FC2562EAD02BC0052262F /* assets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC20F2EAD02BC0052262F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6FC2452EAD02BC0052262F /* chunks in Resources */,
+				AF6FC2462EAD02BC0052262F /* content-scripts in Resources */,
+				AF6FC2492EAD02BC0052262F /* thumbnail.png in Resources */,
+				AF6FC2422EAD02BC0052262F /* wxt.svg in Resources */,
+				AF6FC2442EAD02BC0052262F /* _metadata in Resources */,
+				AF6FC2482EAD02BC0052262F /* manifest.json in Resources */,
+				AF6FC2432EAD02BC0052262F /* popup.html in Resources */,
+				AF6FC24A2EAD02BC0052262F /* options.html in Resources */,
+				AF6FC2472EAD02BC0052262F /* icons in Resources */,
+				AF6FC2412EAD02BC0052262F /* background.js in Resources */,
+				AF6FC24B2EAD02BC0052262F /* assets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AF6FC1E52EAD02BC0052262F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6FC21F2EAD02BC0052262F /* ViewController.swift in Sources */,
+				AF6FC1ED2EAD02BC0052262F /* AppDelegate.swift in Sources */,
+				AF6FC1EF2EAD02BC0052262F /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC1F72EAD02BC0052262F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6FC2202EAD02BC0052262F /* ViewController.swift in Sources */,
+				AF6FC1FE2EAD02BC0052262F /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC2032EAD02BC0052262F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6FC2232EAD02BC0052262F /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF6FC20D2EAD02BC0052262F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6FC2242EAD02BC0052262F /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AF6FC20A2EAD02BC0052262F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF6FC2062EAD02BC0052262F /* BaekjoonCord Extension (iOS) */;
+			targetProxy = AF6FC2092EAD02BC0052262F /* PBXContainerItemProxy */;
+		};
+		AF6FC2142EAD02BC0052262F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF6FC2102EAD02BC0052262F /* BaekjoonCord Extension (macOS) */;
+			targetProxy = AF6FC2132EAD02BC0052262F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		AF6FC1DC2EAD02BB0052262F /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AF6FC1DD2EAD02BB0052262F /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		AF6FC1F02EAD02BC0052262F /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AF6FC1F12EAD02BC0052262F /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		AF6FC1F32EAD02BC0052262F /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AF6FC1F42EAD02BC0052262F /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		AF6FC1FF2EAD02BC0052262F /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AF6FC2002EAD02BC0052262F /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		AF6FC2252EAD02BC0052262F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = H6GY598GK3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AF6FC2262EAD02BC0052262F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = H6GY598GK3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AF6FC2282EAD02BC0052262F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "백준코드 Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.3;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dhoon.bjcord.Extension;
+				PRODUCT_NAME = "BJCORD Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AF6FC2292EAD02BC0052262F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "백준코드 Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.3;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dhoon.bjcord.Extension;
+				PRODUCT_NAME = "BJCORD Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AF6FC22C2EAD02BC0052262F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H6GY598GK3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "백준코드";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0.3;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dhoon.bjcord;
+				PRODUCT_NAME = "Baekjoon Cord";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AF6FC22D2EAD02BC0052262F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H6GY598GK3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "백준코드";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0.3;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dhoon.bjcord;
+				PRODUCT_NAME = "Baekjoon Cord";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AF6FC22F2EAD02BC0052262F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "백준코드 Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 2.0.3;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dhoon.bjcord.Extension;
+				PRODUCT_NAME = "BJCORD Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AF6FC2302EAD02BC0052262F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "백준코드 Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 2.0.3;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dhoon.bjcord.Extension;
+				PRODUCT_NAME = "BJCORD Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AF6FC2332EAD02BC0052262F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "백준코드";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 2.0.3;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dhoon.bjcord;
+				PRODUCT_NAME = "Baekjoon Cord";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AF6FC2342EAD02BC0052262F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "백준코드";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 2.0.3;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dhoon.bjcord;
+				PRODUCT_NAME = "Baekjoon Cord";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AF6FC1D92EAD02BB0052262F /* Build configuration list for PBXProject "BaekjoonCord" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF6FC2252EAD02BC0052262F /* Debug */,
+				AF6FC2262EAD02BC0052262F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF6FC2272EAD02BC0052262F /* Build configuration list for PBXNativeTarget "BaekjoonCord Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF6FC2282EAD02BC0052262F /* Debug */,
+				AF6FC2292EAD02BC0052262F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF6FC22B2EAD02BC0052262F /* Build configuration list for PBXNativeTarget "BaekjoonCord (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF6FC22C2EAD02BC0052262F /* Debug */,
+				AF6FC22D2EAD02BC0052262F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF6FC22E2EAD02BC0052262F /* Build configuration list for PBXNativeTarget "BaekjoonCord Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF6FC22F2EAD02BC0052262F /* Debug */,
+				AF6FC2302EAD02BC0052262F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF6FC2322EAD02BC0052262F /* Build configuration list for PBXNativeTarget "BaekjoonCord (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF6FC2332EAD02BC0052262F /* Debug */,
+				AF6FC2342EAD02BC0052262F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AF6FC1D62EAD02BB0052262F /* Project object */;
+}
